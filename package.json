@@ -1,0 +1,38 @@
+{
+  "name": "ai-knowledge-hub",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --turbopack",
+    "build": "next build --turbopack",
+    "start": "next start"
+  },
+  "dependencies": {
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "next": "15.5.3",
+    "mongodb": "^6.8.0",
+    "zod": "^3.23.8",
+    "next-auth": "^4.24.7",
+    "openai": "^4.67.1",
+    "@pinecone-database/pinecone": "^3.0.3",
+    "pdf-parse": "^1.1.1",
+    "multer": "^1.4.5-lts.1",
+    "lucide-react": "0.544.0",
+    "@types/multer": "^1.4.12",
+    "js-tiktoken": "^1.0.14",
+    "marked": "^14.1.2",
+    "bcryptjs": "^2.4.3"
+  },
+  "devDependencies": {
+    "typescript": "^5",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@types/pdf-parse": "^1.1.4",
+    "@types/bcryptjs": "^2.4.6",
+    "tailwindcss": "3.4.4",
+    "postcss": "^8.4.47",
+    "autoprefixer": "^10.4.20"
+  }
+}
